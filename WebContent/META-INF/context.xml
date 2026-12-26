@@ -1,0 +1,9 @@
+<Context>
+    <Resources>
+        <PreResources
+            className="org.apache.catalina.webresources.FileResourceSet"
+            base="${catalina.base}/conf/shopping-cart/application.properties"
+            webAppMount="/WEB-INF/classes/application.properties"
+            readOnly="true" />
+    </Resources>
+</Context>
